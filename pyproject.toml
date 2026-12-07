@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smtp2pcap"
+version = "0.1.0"
+description = "Offline SMTP conversation and MIME attachment to packet-level PCAP generator for IDS/IPS testing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["scapy>=2.5.0", "typer>=0.12.0", "PyYAML>=6.0", "streamlit>=1.35.0"]
+
+[project.scripts]
+smtp2pcap = "smtp2pcap.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["smtp2pcap*"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
