@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use smtp2pcap in research or testing, please cite this software."
+title: "smtp2pcap"
+version: 0.1.0
+type: software
+abstract: "Offline SMTP conversation and MIME attachment to packet-level PCAP generator."
+license: MIT
