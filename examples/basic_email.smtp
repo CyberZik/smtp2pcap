@@ -1,0 +1,9 @@
+MAIL FROM:<sender@example.test>
+RCPT TO:<recipient@example.test>
+DATA
+From: sender@example.test
+To: recipient@example.test
+Subject: smtp2pcap example
+Content-Type: text/plain; charset=UTF-8
+
+Hello from smtp2pcap.
